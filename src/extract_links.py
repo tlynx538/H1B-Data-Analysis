@@ -16,6 +16,8 @@ for link in links:
     href = link.get_attribute("href")
     links_dict[text] = href
 
+# adding 2026 Q1 data to update
+links_dict['LCA_Disclosure_Data_FY2026_Q1'] = 'https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2026_Q1.xlsx'
 filename = '../data/file_paths.json'
 with open(filename, "w") as f:
         json.dump(links_dict, f)
