@@ -10,6 +10,12 @@ wheels/
 .venv
 env/
 
+eda/.ipynb_checkpoints/
+eda/spark-warehouse
+eda/filtered_h1b_data.xlsx
+src/logs
 
-data/*
-
+# Data Files
+h1b_full.parquet
+data/file_paths.json
+parquet_data/
